@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256">
+  <rect width="100%" height="100%" fill="#2f7d78"/>
+  <text x="50%" y="50%" font-family="Inter, system-ui, sans-serif" font-size="120" fill="#ffffff" font-weight="600" text-anchor="middle" dominant-baseline="central">
+    IM
+  </text>
+</svg>
